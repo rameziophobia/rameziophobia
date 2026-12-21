@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ramez Weissa&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 108, Total Contributions: 11440, Total Commits  : 9476, Total PRs: 960, Total PRs Reviewed: 224, Total Issues: 18</desc>
+        <desc id="descId">Total Stars Earned: 108, Total Contributions: 11442, Total Commits  : 9476, Total PRs: 962, Total PRs Reviewed: 224, Total Issues: 18</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 42.41123712805895;
+        stroke-dashoffset: 42.41123427518415;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="contributions"
-      >11440</text>
+      >11442</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >960</text>
+      >962</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
